@@ -1,15 +1,16 @@
 """Taste of Home: One Line, One Trick.
 
-Writes one home recipe line to /output/entry.txt: a named dish and the
-single trick that makes it taste like home.
+Writes one home recipe line to /output/entry.txt: Grandma's chicken
+congee and the frozen-rice trick that makes it taste like home.
+Stdlib only, deterministic; ENTRY_OUTPUT overrides the output path.
 """
 
 import os
 
 ENTRY = (
-    "Grandma's beef rendang: toast grated coconut until dark as strong "
-    "coffee and pound it in last — steam rises off the glossy, "
-    "smoky-sweet sauce, and Dad calls it 'almost hers', mouth full."
+    "Grandma's chicken congee: freeze the washed rice overnight so the "
+    "grains burst into silk in 20 minutes — ginger steam fogs my glasses, "
+    "and she still asks if I'm 'too thin' between spoonfuls."
 )
 
 
